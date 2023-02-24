@@ -3,8 +3,8 @@
 ## Features
 
 * Display login form
-** Username is the user's email address
-** Password is passed encrypted
-* Link to Forgot Password form
+  * Username is the user's email address
+  * Password is passed encrypted
+* Link to [Forgot Password form](https://github.com/csyphrit/anpanels_v2/wiki/Forgot-Password-Page)
 * Link to Registration form
 * Checkbox to persist login
