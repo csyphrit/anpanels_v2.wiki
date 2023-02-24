@@ -21,7 +21,7 @@
 
 * Link to [User Home page](https://github.com/csyphrit/anpanels_v2/wiki/User-Home-Page)
 * Link to User's Schedule
-* Link to User's Profile form
+* Link to [Profile form](https://github.com/csyphrit/anpanels_v2/wiki/Profile-Page)
 * Link to Add Panel form
 * Link to Add Gameshow form
 * Logout
