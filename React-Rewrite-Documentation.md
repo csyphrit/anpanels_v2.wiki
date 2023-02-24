@@ -3,7 +3,7 @@ The ANPanels site was originally written in PHP using the Yii Framework. The anp
 * [Header & Footer](https://github.com/csyphrit/anpanels_v2/wiki/Header-&-Footer)
 * [Login page](https://github.com/csyphrit/anpanels_v2/wiki/Login-Page)
 * [Registration page](https://github.com/csyphrit/anpanels_v2/wiki/Registration-Page)
-* User Home
+* [User Home](https://github.com/csyphrit/anpanels_v2/wiki/User-Home-Page)
   * User Schedule
   * User Profile
   * Add Event - Panel, Gameshow
