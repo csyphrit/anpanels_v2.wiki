@@ -5,12 +5,12 @@ The Registration form is configurable per convention (when using ANPanels as a m
 ![image](https://user-images.githubusercontent.com/5427879/221265851-aee9e1c8-e19c-4fbf-88df-48769dd218d2.png)
 
 * Account Information
-  * Email Address
-  * Password - passed encrypted
+  * Email Address (required)
+  * Password (required) - passed encrypted
 * Registration Information
-  * Registered Name - full, legal name
-  * Registration Status - Has pre-registered, will pre-register, will buy at door
-  * Age - 18+, 16-18, under 16
+  * Registered Name (required) - full, legal name
+  * Registration Status (required) - Has pre-registered, will pre-register, will buy at door
+  * Age (required) - 18+, 16-18, under 16
 
 ![image](https://user-images.githubusercontent.com/5427879/221270446-969fa162-b505-473c-89b7-2fbc258bd329.png)
 
