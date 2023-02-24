@@ -1,6 +1,8 @@
-![image](https://user-images.githubusercontent.com/5427879/221265851-aee9e1c8-e19c-4fbf-88df-48769dd218d2.png)
+The Registration form is configurable per convention (when using ANPanels as a multi-site installation). Each form field can be turned on/off. The label and hint for each field are also configurable per convention and per language.
 
 ## Features
+
+![image](https://user-images.githubusercontent.com/5427879/221265851-aee9e1c8-e19c-4fbf-88df-48769dd218d2.png)
 
 * Account Information
   * Email Address
