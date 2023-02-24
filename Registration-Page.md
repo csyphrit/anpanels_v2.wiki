@@ -34,3 +34,6 @@ The Registration form is configurable per convention (when using ANPanels as a m
   * Previous Moderated Panels
 * At-Con Availability
   * Unavailability
+* Registration button
+  * Validates form
+  * Submits form
