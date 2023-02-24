@@ -3,6 +3,6 @@
 ## Features
 
 * Input for user's email address
- * Check if email exists in system:
-  * If exists, immediately send email and display success message
-  * If not exists, display error message
+  * Check if email exists in system:
+    * If exists, immediately send email and display success message
+    * If not exists, display error message
