@@ -1,10 +1,10 @@
-The ANPanels site was originally written in PHP using the Yii Framework. The anpanels_v2 project rewrites the site into React and NodeJS.
+The ANPanels site was originally written in PHP using the [Yii Framework](https://www.yiiframework.com/). The anpanels_v2 project rewrites the site into [React](https://reactjs.org/) and [NodeJS](https://nodejs.org/en/).
 
-* [Header & Footer](https://github.com/csyphrit/anpanels_v2/wiki/Header-&-Footer)
-* [Login page](https://github.com/csyphrit/anpanels_v2/wiki/Login-Page)
-* [Registration page](https://github.com/csyphrit/anpanels_v2/wiki/Registration-Page)
-* [User Home](https://github.com/csyphrit/anpanels_v2/wiki/User-Home-Page)
+* [Header & Footer](Header-&-Footer)
+* [Login page](Login-Page)
+* [Registration page](Registration-Page)
+* [User Home](User-Home-Page)
   * User Schedule
-  * [Profile form](https://github.com/csyphrit/anpanels_v2/wiki/Profile-Page)
-  * Add Event - [Panel](https://github.com/csyphrit/anpanels_v2/wiki/Add-Panel-Page), [Gameshow](Add-Gameshow)
+  * [Profile form](Profile-Page)
+  * Add Event - [Panel](Add-Panel-Page), [Gameshow](Add-Gameshow)
 * Admin Home
