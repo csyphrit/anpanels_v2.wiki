@@ -7,4 +7,4 @@ The ANPanels site was originally written in PHP using the [Yii Framework](https:
   * User Schedule
   * [Profile form](Profile-Page)
   * Add Event - [Panel](Add-Panel-Page), [Gameshow](Add-Gameshow)
-* Admin Home
+* [Admin Home](Admin-Home-Page)
